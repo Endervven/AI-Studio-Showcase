@@ -1,0 +1,8 @@
+{
+  "name": "AI Studio Showcase",
+  "description": "A comprehensive web application showcasing the diverse capabilities of the Gemini API, including chat, image generation/editing, live audio conversations, grounded search, and advanced analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
